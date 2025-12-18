@@ -23,4 +23,19 @@ qrcodes/
 QR/
 
 # Misc
-*.zip           
+*.zip    
+
+# PHP / Composer
+composer.lock        
+
+# Database dumps / SQL
+*.sql                
+
+# IDEs
+.idea/              
+*.code-workspace
+
+# XAMPP-specific (if any are inside the project folder)
+xampp/
+phpMyAdmin/
+mysql/
