@@ -1,0 +1,26 @@
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies (can be restored with Composer)
+vendor/          
+
+# Environment / secrets (if you add them later)
+.env
+*.env
+
+# Logs and temp
+*.log
+tmp/
+cache/
+
+# User uploads and generated files
+uploads/
+mailoutput/
+mailtodisk/
+qrcodes/
+QR/
+
+# Misc
+*.zip           

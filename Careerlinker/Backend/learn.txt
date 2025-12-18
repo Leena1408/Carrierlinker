@@ -1,0 +1,28 @@
+                <!-- <div class="row"> -->
+                <?php // if ($query->rowCount() > 0): ?>
+                    <?php foreach ($results as $result): ?>
+                        <div class="col-md-4">
+                            <div class="card" style="margin-bottom: 20px;">
+                                <div class="card-body" id="capture-<?php echo $result->ID; ?>"> <!-- Adding an ID for capture -->
+                                    <h5 class="card-title">
+                                        Welcome To: <u style="color: green; font-weight: bold;"><?php echo htmlentities($result->FullName); ?></u>
+                                    </h5>
+                                    <p class="card-text">
+                                        Status: 
+                                        <span style="font-weight: bold; color: <?php echo htmlentities($result->Status == "1" ? 'green' : 'red'); ?>;">
+                                            <?php echo htmlentities($result->Status == "1" ? "Active" : "Inactive"); ?>
+                                        </span>
+                                    </p>
+                                    <h6>Scan QR Code:</h6>
+                                    <?php if (isset($qrCodes[$result->ID])): ?>
+                                        <img src="<?php echo $qrCodes[$result->ID]; ?>" alt="QR Code" style="width: 100px; height: 100px;" />
+                                    <?php else: ?>
+                                        <p>QR code could not be generated.</p>
+                                    <?php endif; ?>
+                                </div>
+                                <button onclick="captureImage('<?php echo $result->ID; ?>')" class="btn btn-primary mt-2">Download Image</button>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                <?php endif; ?>
+            </div>

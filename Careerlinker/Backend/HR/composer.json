@@ -1,0 +1,9 @@
+{
+    "name": "abhir/jobportal",
+    "autoload": {
+        "psr-4": {
+            "Abhir\\Jobportal\\": "src/"
+        }
+    },
+    "require": {}
+}

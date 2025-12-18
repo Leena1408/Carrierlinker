@@ -1,0 +1,19 @@
+{
+    "name": "abhir/job-portal",
+    "type": "library",
+    "license": "yeas",
+    "autoload": {
+        "psr-4": {
+            "Abhir\\JobPortal\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "skip"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.0",
+        "chillerlan/php-qrcode": "^5.0"
+    }
+}

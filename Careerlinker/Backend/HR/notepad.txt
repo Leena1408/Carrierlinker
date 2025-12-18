@@ -1,0 +1,30 @@
+   <?php if ($applications): ?>
+        <table class="table table-bordered mt-4">
+            <thead>
+
+                <tr>
+                    <!-- <th>Application ID</th>
+                    <th>Job Title</th>
+                    <th>Company Name</th>
+                    <th>Applicant Name</th>
+                    <th>Email ID</th>
+                    <th>Mobile Number</th>
+                    <th>Salary</th>
+                    <th>HR ID</th>
+                    <th>Date Applied</th> -->
+                </tr>
+            </thead>
+            <tbody>
+                <?php foreach ($applications as $application): ?>
+                    <tr>
+                        <!-- <td><?php echo htmlentities($application->application_id); ?></td>
+                        <td><?php echo htmlentities($application->jobname); ?></td>
+                        <td><?php echo htmlentities($application->companyname); ?></td>
+                        <td><?php echo htmlentities($application->FullName); ?></td>
+                        <td><?php echo htmlentities($application->EmailId); ?></td>
+                        <td><?php echo htmlentities($application->MobileNumber); ?></td>
+                        <td><?php echo htmlentities($application->salary); ?></td>
+                        <td><?php echo htmlentities($application->hr_id); ?></td>
+                        <td><?php echo htmlentities($application->created_at); ?></td> -->
+                    </tr>
+                         <?php endforeach; ?>
